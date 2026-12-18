@@ -1,2 +1,22 @@
-# vietnamese-prompt-library-sme-free
-Free version of the Vietnamese Prompt Library SME skill. Pro version available on Agensi.
+# Vietnamese Prompt Library for SMEs — Free Starter
+
+Ready-to-use Vietnamese prompt templates for small businesses: sales, support, content, hiring and daily operations.
+
+**English:** A free starter edition by Le Trung Dung: the core workflow and checklist. The Pro edition on Agensi adds the full playbook, scoring rubric, templates, worked examples and a validator script.
+
+**Tiếng Việt:** Bản khởi đầu miễn phí của Lê Trung Dũng: quy trình cốt lõi và danh sách kiểm tra. Bản Pro trên Agensi có thêm playbook đầy đủ, thang điểm, mẫu biểu, ví dụ làm thật và script kiểm tra.
+
+## Core workflow
+1. Pick the task family: sales, support, content, hiring, operations
+2. Fill the context slots: product, customer, tone, limits
+3. Run the prompt and check facts against your real data
+4. Save the version that worked with your filled example
+5. Turn repeated tasks into a one-page team sheet
+6. Review monthly; delete prompts nobody uses
+
+## Deliverables
+- 40 filled prompt templates in Vietnamese
+- Team one-page prompt sheet
+- Fact-check checklist per task family
+
+MIT licence. Contributions welcome — see CONTRIBUTING.md.
