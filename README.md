@@ -23,4 +23,4 @@ MIT licence. Contributions welcome — see CONTRIBUTING.md.
 
 ## Download
 
-`GITHUB-VIETNAMESE-PROMPT-LIBRARY-SME-FREE-V1-1-13.zip` — the current free package (v1.1.13, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+`GITHUB-VIETNAMESE-PROMPT-LIBRARY-SME-FREE-V1-1-14.zip` — the current free package (v1.1.14, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
